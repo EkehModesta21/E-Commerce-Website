@@ -1,0 +1,379 @@
+*{ 
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    overflow-x: hidden;
+}
+/* p, h1, h2, h4 span{
+    margin: 0;
+} */
+p{
+    line-height: 160%;
+    color: #858a90;
+}
+h1,h2{
+    line-height: 140%;
+}
+h1{
+     font-size: 40px;
+}
+h2{
+    font-size: 36px;
+}
+h4{
+    font-size: 18px;
+    font-weight: 600;
+}
+@media (max-width: 1000px){
+    body{
+        /* background-color: red; */
+
+    }
+    h1{
+        font-size: 34px;
+    }
+    h2{
+        font-size: 28px;
+    }
+    h4{
+        font-size: 16px;
+    }
+}
+@media (max-width: 500px){
+    body{
+        /* background-color: green; */
+        padding: 0;
+    }
+    h1{
+        font-size: 28px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    h4{
+        font-size: 16px;
+    }
+}
+
+/* ------The header------ */
+header{
+    position: sticky;
+    top: 0px;
+    margin: 0px auto 32px;
+    background-color: rgb(255, 255, 255, 0.98);
+    width: 100%;
+}
+.header{
+    margin: auto;
+    padding: 32px;
+    max-width: 1200px;
+    width: 86%;
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    width: 140px;
+    height: 40px;
+}
+.buttons{
+    padding: 12px 32px;
+    height: 44px;
+    width: fit-content;
+    background-color: rgba(102, 60, 220, 1);
+    color: #fff;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+}
+@media (max-width: 500px){
+
+}
+/* ------The main body------ */
+.mainbody{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 104px;
+    /* padding: 0px 120px; */
+    max-width: 1200px;
+    margin: 0px auto;
+    width: 86%;
+}
+@media (max-width: 500px){
+    .mainbody{
+        gap: 72px;
+    }
+}
+/* ------The hero section------ */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.heroleft{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.heroleft button{
+    width: 200px;
+    margin-top: 24px;
+}
+.heroimg{
+    max-width: 500px;
+    height: auto;
+}
+.badge{
+    display: inline-block;
+    width: fit-content;
+    text-align: center;
+    padding: 4px 16px;
+    background-color: rgba(102, 60, 220, 0.04);
+    border: 1px solid rgba(102, 60, 220, 0.12);
+    border-radius: 24px;
+    font-size: 14px;
+}
+.badge p{
+    color: #19132d;
+}
+.purpletexts{
+    color: rgba(102, 60, 220, 1);
+}
+
+@media (max-width: 1000px){
+    .hero{
+        display: block;
+        text-align: center;
+    }
+    .heroleft{
+        margin: 0 auto;
+        margin-bottom: 40px;
+        max-width: 540px;
+        gap: 16px;
+    }
+    .badge, .heroleft button{
+        margin: 0 auto;
+    }
+    .heroimg{
+        max-width: 340px;
+        height: auto;
+    }
+}
+@media (max-width: 500px){
+    .heroimg{
+        max-width: 320px;
+        height: auto;
+    }
+}
+/* ------The features------ */
+.features{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+.featurestexts{
+    text-align: center;
+    max-width: 540px;
+}
+.featurestexts h2{
+    margin-bottom: 8px;
+}
+.cardsdiv{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 24px;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.cardsimg{
+    width: 48px;
+    height: 48px;
+}
+.cards div h4{
+    margin-bottom: 8px;
+}
+@media (max-width: 1000px) {
+    .cardsdiv{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+}
+@media (max-width: 500px){
+    .cardsdiv{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+/* ------The CTA------ */
+.cta{
+    /* width: auto; */
+    padding: 72px 32px 0px 32px;
+    background-color: #19132d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 580px;
+    position: relative;
+    border-radius: 24px;
+    z-index: -1;
+    overflow: hidden;
+}
+.ctatop{
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ctatexts{
+    text-align: center;
+    margin-bottom: 24px;
+}
+.ctatop h2{
+    color: #fff;
+    margin-bottom: 8px;
+}
+.ctabutton{
+    /* position: relative;
+    z-index: 1; */
+}
+.ctabottom{
+    position: absolute;
+    bottom: -4px;
+}
+.ctabottom img{
+    width: auto;
+    max-width: 800px;
+    height: auto;
+}
+@media (max-width: 1000px){
+    .cta{
+        height: 480px;
+    }
+   .ctabottom img{
+        max-width: 720px;
+        height: auto;
+   }
+}
+
+@media (max-width: 500px){
+    .cta{
+        height: auto;
+        padding: 48px 24px;
+    }
+   .ctabottom img{
+        display: none;
+        height: auto;
+   }
+}
+/* ------The other features------ */
+.otherfeatures{
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+}
+.leftimg img{
+    max-width: 440px;
+    height: auto;
+}
+.othercardsdiv{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+@media (max-width: 1000px){
+   .otherfeatures{
+        display: block;
+        text-align: center;
+    }
+    .leftimg img{
+        margin: 0 auto;
+        margin-bottom: 48px;
+    }
+    .cards{
+        text-align: left;
+    }
+}
+@media (max-width: 500px){
+    .leftimg img{
+        max-width: 320px;
+        height: auto;
+    }
+    .othercardsdiv{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+/* ------The footer------ */
+footer{
+    background-color: #19132d;
+    margin-top: 72px;
+    padding: 72px 0px;
+    /* height: 400px; */
+  
+}
+.footer{
+    width: 86%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    margin: 0 auto;
+}
+footer h2{
+    color: #fff;
+}
+footer hr{
+    width: 100%;
+    color: rgb(255, 255, 255, 0.12);
+}
+.bottom{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.socialsdiv{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: #fff;
+}
+.socials{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.socials span{
+    text-decoration: underline;
+}
+@media (max-width: 1000px){
+    .bottom{
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+    .socials{
+        text-align: center;
+    }
+    .socialsdiv{
+        grid-template-columns: 1fr;
+        gap: 24px;
+        place-items: center;
+}
+}
+@media (max-width: 500px){
+    /* footer{
+        padding: 72px 32px;
+    } */
+}
